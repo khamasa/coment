@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Comment Box</title>
+</head>
+<body>
+  <h2>Write a Comment</h2>
+  <input type="text" id="comment" placeholder="Type comment here">
+  <button onclick="postComment()">Post</button>
+
+  <p id="display"></p>
+
+  <script>
+    function postComment() {
+      document.getElementById("display").textContent =
+        document.getElementById("comment").value;
+      document.getElementById("comment").value = "";
+    }
+  </script>
+</body>
+</html>
